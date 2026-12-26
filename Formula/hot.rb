@@ -1,28 +1,28 @@
 class Hot < Formula
   desc "Hot programming language and runtime"
   homepage "https://hot.dev"
-  version "3.0.29"
+  version "3.0.30"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://get.hot.dev/releases/3.0.29/hot_3.0.29_macos_arm64.tar.gz"
-      sha256 "148fabe2a946db753f1898e8748d2c8a6f286c9cb9728398412b45a816afcde9"
+      url "https://get.hot.dev/releases/3.0.30/hot_3.0.30_macos_arm64.tar.gz"
+      sha256 "e7b9eecf9481579716c58ca9cca287b7c4b3af40e1070ee1d451fb12593dfdce"
     end
     on_intel do
-      url "https://get.hot.dev/releases/3.0.29/hot_3.0.29_macos_x86_64.tar.gz"
-      sha256 "680eaf18d29ebeee9b7aa419d7a4dd01d725955c55cae454b87c306103470145"
+      url "https://get.hot.dev/releases/3.0.30/hot_3.0.30_macos_x86_64.tar.gz"
+      sha256 "3b1ffb505f5e3581821f3f6609a30a6f9f14bc4f5818fb110ea01a0a549a9fec"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://get.hot.dev/releases/3.0.29/hot_3.0.29_linux_arm64.tar.gz"
-      sha256 "3f34c549c365a53b3585d3feadb4f42bd5286cc9ac1c7ac7c4b9a7ec91e2eb46"
+      url "https://get.hot.dev/releases/3.0.30/hot_3.0.30_linux_arm64.tar.gz"
+      sha256 "598a838847ce14537cd3895b565984bfda24464c6939d482765776568b68cb99"
     end
     on_intel do
-      url "https://get.hot.dev/releases/3.0.29/hot_3.0.29_linux_x86_64.tar.gz"
-      sha256 "b2f2412ad9f46f485f2a6d8db5b8c4fe1f8c1a62339fd0f4f51042870424f503"
+      url "https://get.hot.dev/releases/3.0.30/hot_3.0.30_linux_x86_64.tar.gz"
+      sha256 "b69782ed5d242dbf1def19600bcb6cec1092cc34d8d5bfaa1f4e3cd61259ce9e"
     end
   end
 
